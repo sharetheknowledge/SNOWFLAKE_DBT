@@ -10,7 +10,7 @@
 
     {{ get_season('started_at')}} AS STATION_OF_YEAR
     
-    from {{ source('demo', 'bike') }}
+    from {{ ref('stg_bike') }}
     where started_at !='started_at'
  )
 
